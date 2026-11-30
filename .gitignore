@@ -1,0 +1,4 @@
+cpu_sim
+test_cpu
+*.o
+*.out
