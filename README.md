@@ -1,6 +1,6 @@
 # Simulador de CPU de 8 bits em C
 
-Simulador educacional de um processador de 8 bits desenvolvido em C, capaz de interpretar e executar um conjunto mínimo de instruções Assembly, demonstrando na prática o funcionamento dos registradores, da ULA, da memória e da Unidade de Controle microprogramada.
+Simulador educacional de um processador de 8 bits desenvolvido em C, capaz de interpretar e executar um conjunto mínimo de instruções Assembly, demonstrando na prática o funcionamento dos registradores, da ULA, da memória e da Unidade de Controle microprogramada. Alunos: Kauã Vieira Porto, Lorenzzo Freitas Pagotti, Izabela Ferreira
 
 ## Arquitetura Implementada
 
